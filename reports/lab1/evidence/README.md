@@ -1,12 +1,14 @@
-# Lab 01 evidence
+# Minh chứng Lab 01
 
-| File | What it proves |
+Ảnh bên dưới được chụp trong VS Code khi chạy Lab 01 trên máy cá nhân. Repo hiện chứa bản chép dữ liệu và script liên quan từ thư mục Starter cho Lab 01.
+
+| File | Nội dung |
 |---|---|
-| `01_environment.png` | VS Code Explorer tree and integrated terminal showing JAVA_HOME, Python 3.11, Java 17, and PySpark versions |
-| `02_folder.png` | VS Code Explorer and terminal listing project folders; local `.venv` is ready and excluded from Git |
-| `03_smoke_default.png` | VS Code terminal command, `local[2]`, 10,000 rows, five groups of 2,000 and two partitions |
-| `05_explore_schema.png` | VS Code terminal run, 17-field schema and 17,544 × 17 shape |
-| `06_explore_sample.png` | Spark `show(10)` result in VS Code terminal |
-| `07_explore_stats.png` | `describe()` output for temp, hum, windspeed and cnt in VS Code terminal |
+| `01_environment.png` | Phiên bản Java, Python, PySpark và JAVA_HOME |
+| `02_folder.png` | Cây thư mục Starter, môi trường ảo và terminal |
+| `03_smoke_default.png` | Smoke test mặc định: 5 nhóm × 2.000 dòng |
+| `05_explore_schema.png` | Lệnh chạy khảo sát và số dòng/cột |
+| `06_explore_sample.png` | Schema 17 cột và 10 dòng mẫu |
+| `07_explore_stats.png` | Thống kê mô tả 4 trường |
 
-The screenshots show the VS Code window with the Explorer, Python source, and integrated terminal. The changed-modulo 10-group result is preserved as `../lab1_environment_10groups.json`; the report includes the before/after comparison.
+Các log và JSON trong thư mục cha được ghi từ lần chạy lại tại repo. Kết quả E1/E2 lưu trực tiếp dưới dạng log và JSON.

@@ -1,0 +1,29 @@
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+[
+  {
+    "master": "local[1]",
+    "rows": 1000000,
+    "partitions": 2,
+    "seconds": [
+      0.3827343999873847,
+      0.35432589997071773,
+      0.2643329999409616
+    ],
+    "median_seconds": 0.35432589997071773
+  },
+  {
+    "master": "local[2]",
+    "rows": 1000000,
+    "partitions": 2,
+    "seconds": [
+      0.25636200001463294,
+      0.22165770002175122,
+      0.20975170005112886
+    ],
+    "median_seconds": 0.22165770002175122
+  }
+]
+SUCCESS: The process with PID 41928 (child process of PID 40392) has been terminated.
+SUCCESS: The process with PID 40392 (child process of PID 21748) has been terminated.
+SUCCESS: The process with PID 21748 (child process of PID 25488) has been terminated.

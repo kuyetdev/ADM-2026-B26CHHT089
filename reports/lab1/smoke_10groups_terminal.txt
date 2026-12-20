@@ -49,6 +49,6 @@ To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLeve
     ]
   ]
 }
-SUCCESS: The process with PID 35084 (child process of PID 32744) has been terminated.
-SUCCESS: The process with PID 32744 (child process of PID 26852) has been terminated.
-SUCCESS: The process with PID 26852 (child process of PID 28488) has been terminated.
+SUCCESS: The process with PID 8200 (child process of PID 28140) has been terminated.
+SUCCESS: The process with PID 28140 (child process of PID 16316) has been terminated.
+SUCCESS: The process with PID 16316 (child process of PID 6176) has been terminated.

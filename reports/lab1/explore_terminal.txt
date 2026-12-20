@@ -1,3 +1,6 @@
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/20 14:15:53 WARN SparkStringUtils: Truncated the string representation of a plan since it was too large. This behavior can be adjusted by setting 'spark.sql.debug.maxToStringFields'.
 root
  |-- instant: integer (nullable = true)
  |-- dteday: date (nullable = true)
@@ -45,6 +48,6 @@ Number of columns: 17
 |    max|             0.9951|               1.0|            0.5956|               388|
 +-------+-------------------+------------------+------------------+------------------+
 
-SUCCESS: The process with PID 31796 (child process of PID 37256) has been terminated.
-SUCCESS: The process with PID 37256 (child process of PID 16996) has been terminated.
-SUCCESS: The process with PID 16996 (child process of PID 17232) has been terminated.
+SUCCESS: The process with PID 29308 (child process of PID 43684) has been terminated.
+SUCCESS: The process with PID 43684 (child process of PID 29328) has been terminated.
+SUCCESS: The process with PID 29328 (child process of PID 18868) has been terminated.

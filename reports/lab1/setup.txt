@@ -1,0 +1,13 @@
+OS: Microsoft Windows 11 Pro 10.0.26300
+CPU: 12th Gen Intel(R) Core(TM) i5-12400F
+Cores: 6; logical processors: 12
+RAM GiB: 31.8
+Disk E free GiB: 11.5
+Python: Python 3.11.9
+JAVA_HOME: C:\Users\Admin\.tools\jdk-17.0.20.1+1
+Java: C:\Users\Admin\.tools\jdk-17.0.20.1+1\bin\java.exe
+Venv + requirements + upgrade pip: 75.9 s; Python/JDK already installed
+openjdk version "17.0.20.1" 2026-08-18 LTS
+OpenJDK Runtime Environment Microsoft-14940689 (build 17.0.20.1+1-LTS)
+OpenJDK 64-Bit Server VM Microsoft-14940689 (build 17.0.20.1+1-LTS, mixed mode, sharing)
+PySpark: 3.5.10
